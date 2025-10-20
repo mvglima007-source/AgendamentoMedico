@@ -1,0 +1,150 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #256d85, #3b4cca);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    color: #fff;
+}
+
+main {
+    width: 100%;
+    max-width: 700px;
+}
+
+.container {
+    background-color: #1e2d40;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+}
+
+.container h1 {
+    margin-bottom: 30px;
+    font-size: 28px;
+    text-align: center;
+    color: #40e0d0;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* Labels padrão */
+label {
+    font-size: 14px;
+    color: #b0c4de;
+    margin-bottom: 5px;
+    display: block;
+}
+
+/* Inputs e selects padrão */
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="number"],
+input[type="date"],
+input[type="time"],
+input[type="textarea"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border-radius: 20px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+    background-color: #f9f9f9;
+    color: #333;
+    transition: 0.3s ease;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #40e0d0;
+    box-shadow: 0 0 6px rgba(64, 224, 208, 0.4);
+    background-color: #fff;
+}
+
+/* Corrige visual de textarea mal colocado */
+input[type="textarea"] {
+    height: 100px;
+    resize: vertical;
+
+}
+
+
+/* Estilo dos inputs */
+input[type="radio"],
+input[type="checkbox"] {
+    accent-color: #40e0d0;
+    transform: scale(1.1);
+    margin-right: 6px;
+}
+
+/* Opcional: força alinhar os pares */
+.radio-group label,
+.checkbox-group label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 14px;
+    color: #f1f1f1;
+}
+
+/* Títulos dos grupos */
+label[for="conveniado"],
+label[for="servicos"] {
+    margin-top: 10px;
+    margin-bottom: 6px;
+    display: block;
+    font-weight: bold;
+}
+
+/* Botão */
+button#btnSalvar {
+    margin-top: 20px;
+    width: 100%;
+    padding: 12px;
+    background-color: #40e0d0;
+    color: #1e2d40;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+button#btnSalvar:hover {
+    background-color: #2bc4b1;
+    transform: translateY(-2px);
+}
+
+/* Responsivo */
+@media (max-width: 600px) {
+    .container {
+        padding: 30px 20px;
+    }
+
+    .container h1 {
+        font-size: 24px;
+    }
+
+    .radio-group,
+    .checkbox-group {
+        flex-direction: column;
+        gap: 10px;
+    }
+}

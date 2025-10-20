@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agendamento de pacientes</title>
+    <link rel="stylesheet" href="agendamento.css">
+
+    <script src="agendamento.js" defer></script>
+</head>
+
+<body>
+    <main>
+        <div class="container">
+            <h1>Cadastro </h1>
+
+            <form action="">
+                <label for="nome">Nome: </label>
+                <input type="text"  name="nome" id="nome" required>
+
+
+                <label for="email">Email: </label>
+                <input type="email" id="email" name="email" required>
+
+
+                <label for="telefone">Telefone: </label>
+                <input type="tel" name="telefone" id="telefone" required>
+
+
+                <label for="idade">Idade: </label>
+                <input type="number" id="idade" name="idade" required>
+
+
+                <label for="data">Data: </label>
+                <input type="date" id="data" name="data" required>
+
+
+                <label for="horario">horario: </label>
+                <input type="time" id="horario" name="horario"required>
+
+
+                <label for="especialidade">Especialidade: </label>
+                <input type="textarea" id="especialidade" name="especialidade"required>
+
+
+                <label for="conveniado">Tem convenio ?
+                    <input type="radio" id="sim" name="conveniado" required>Sim
+                    <input type="radio" id="nao" name="conveniado" required>Não
+                </label>
+
+
+
+                <label for="servicos">Serviços adicionais:
+
+                    <input type="checkbox" id="Retorno" name="servicos" > Retorno
+                    <input type="checkbox" id="Exames" name="servicos">Exames
+                    <input type="checkbox" id="Teleconsulta" name="servicos">Teleconsultas
+                    <input type="checkbox" id="ReceitaM" name="servicos">Receita Médica
+                </label>
+
+
+
+                <label for="sintomas">Sintomas relatados </label>
+                <input type="textarea" id="sintomas" name="sintomas" required>
+
+                <label for="medico">Médico Responsável </label>
+                <select name="medico" id="medico">
+                    <option value="">Dr. Silva</option>
+                    <option value="">Dr. Ana</option>
+                    <option value="">Dr. João</option>
+                </select>
+
+            </form>
+            <button type="submit" id="btnSalvar" onclick="coletarDados(event)">Salvar Agendamento</button>
+
+        </div>
+    </main>
+
+
+
+</body>
+
+</html>
